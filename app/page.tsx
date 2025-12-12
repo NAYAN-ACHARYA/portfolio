@@ -40,35 +40,37 @@ export default function Home() {
         </motion.section>
 
         {/* About Me Section */}
-        <motion.section
-          id="about"
-          className="mt-12 sm:mt-20 md:mt-32 px-2 sm:px-4 scroll-mt-32"
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-          viewport={{ once: true }}
-        >
-          <div className="max-w-3xl mx-auto">
-            <h2 className="text-white text-2xl sm:text-3xl md:text-4xl font-bold mb-6">
-              About Me
-            </h2>
-            <div className="text-gray-400 text-base sm:text-lg md:text-xl leading-relaxed text-justify">
-              I&apos;m a Computer Science undergraduate at{" "}
-              <span className="text-white font-medium">IIIT Jabalpur</span>, graduating in 2027, currently with a{" "}
-              <span className="text-white font-medium">8.6 CGPA</span>. I&apos;m passionate about{" "}
-              <span className="text-white">Data Structures, Algorithms</span>, and building scalable applications using the{" "}
-              <span className="text-white">MERN stack</span>.
-              <br />
-              <br />
-              I&apos;m a <span className="text-white">3⭐ CodeChef</span> rated coder and hold the{" "}
-              <span className="text-white">Specialist(1451 max)</span> rank on Codeforces. I&apos;ve solved over{" "}
-              <span className="text-white">450+ problems on LeetCode</span>, constantly improving my problem-solving skills.
-              <br />
-              <br />
-              I enjoy turning ideas into code and pushing my limits through projects and competitive programming challenges.
-            </div>
-          </div>
-        </motion.section>
+       <motion.section
+  id="about"
+  className="mt-12 sm:mt-20 md:mt-32 px-2 sm:px-4 scroll-mt-32"
+  initial={{ opacity: 0, y: 30 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.6 }}
+  viewport={{ once: true }}
+>
+  <div className="max-w-3xl mx-auto">
+    <h2 className="text-white text-2xl sm:text-3xl md:text-4xl font-bold mb-6">
+      About Me
+    </h2>
+    <div className="text-gray-400 text-base sm:text-lg md:text-xl leading-relaxed text-justify">
+      I&apos;m a Computer Science undergraduate at{" "}
+      <span className="text-white font-medium">IIIT Jabalpur</span>, graduating in 2027, currently with a{" "}
+      <span className="text-white font-medium">8.6 CGPA</span>. I&apos;m passionate about{" "}
+      <span className="text-white">Data Structures, Algorithms</span>, and building scalable applications using the{" "}
+      <span className="text-white">MERN stack</span>.
+      <br />
+      <br />
+      I&apos;m a <span className="text-white">3⭐ CodeChef</span> rated coder, a{" "}
+      <span className="text-white">Specialist (1451 max)</span> on Codeforces, and a{" "}
+      <span className="text-white">Knight on LeetCode</span>. I&apos;ve solved over{" "}
+      <span className="text-white">450+ problems on LeetCode</span>, constantly improving my problem-solving skills.
+      <br />
+      <br />
+      I enjoy turning ideas into code and pushing my limits through projects and competitive programming challenges.
+    </div>
+  </div>
+</motion.section>
+
 
         {/* Skills Section */}
         <motion.section
