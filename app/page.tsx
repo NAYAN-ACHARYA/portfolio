@@ -145,7 +145,7 @@ export default function Home() {
               </div>
 
               <a
-                href="https://drive.google.com/your-certificate-link"
+                href="https://drive.google.com/file/d/1_JSlTonK91I1Vp4lRxWd2Ej11ZYkghT9/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 text-blue-400 hover:text-blue-300 transition-colors whitespace-nowrap"
