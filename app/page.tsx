@@ -3,19 +3,28 @@
 import Header from "../components/Header";
 import ProjectCard from "../components/ProjectCard";
 import Skills from "@/components/Skills";
-import { Mail, Github, Linkedin, Instagram } from "lucide-react";
+import {
+  Mail,
+  Github,
+  Linkedin,
+  Instagram,
+  ExternalLink,
+} from "lucide-react";
 import { motion } from "framer-motion";
 import { ReactNode } from "react";
+
 interface ContactItemProps {
   icon: ReactNode;
   href: string;
   label: string;
-  color: "blue" | "pink"; // restrict colors to the ones you use
+  color: "blue" | "pink";
 }
+
 export default function Home() {
   return (
     <>
       <Header />
+
       <main className="max-w-5xl mx-auto px-4 py-10 pt-40 yscroll-smooth">
         {/* Hero Section */}
         <motion.section
@@ -31,48 +40,68 @@ export default function Home() {
             </div>
 
             <div className="text-gray-400 text-base sm:text-lg md:text-[1.3rem] break-words leading-relaxed text-justify">
-              I&apos;m a software developer with a strong interest in Full-Stack Development and Software Architecture. As a student and an enthusiastic learner, I enjoy building scalable web applications, experimenting with modern technologies, and exploring how intelligent systems work.
+              I&apos;m a software developer with a strong interest in
+              Full-Stack Development and Software Architecture. As a student and
+              an enthusiastic learner, I enjoy building scalable web
+              applications, experimenting with modern technologies, and
+              exploring how intelligent systems work.
               <br />
               <br />
-              I&apos;m currently working on personal and open-source projects that challenge my thinking and push me to grow. Let&apos;s connect and chat about systems, development, or anything in between!
+              I&apos;m currently working on personal and open-source projects
+              that challenge my thinking and push me to grow. Let&apos;s connect
+              and chat about systems, development, or anything in between!
             </div>
           </div>
         </motion.section>
 
-        {/* About Me Section */}
-       <motion.section
-  id="about"
-  className="mt-12 sm:mt-20 md:mt-32 px-2 sm:px-4 scroll-mt-32"
-  initial={{ opacity: 0, y: 30 }}
-  whileInView={{ opacity: 1, y: 0 }}
-  transition={{ duration: 0.6 }}
-  viewport={{ once: true }}
->
-  <div className="max-w-3xl mx-auto">
-    <h2 className="text-white text-2xl sm:text-3xl md:text-4xl font-bold mb-6">
-      About Me
-    </h2>
-    <div className="text-gray-400 text-base sm:text-lg md:text-xl leading-relaxed text-justify">
-      I&apos;m a Computer Science undergraduate at{" "}
-      <span className="text-white font-medium">IIIT Jabalpur</span>, graduating in 2027, currently with a{" "}
-      <span className="text-white font-medium">8.3 CGPA</span>. I&apos;m passionate about{" "}
-      <span className="text-white">Data Structures, Algorithms</span>, and building scalable applications using the{" "}
-      <span className="text-white">MERN stack</span>.
-      <br />
-      <br />
-      I&apos;m a <span className="text-white">3⭐ CodeChef</span> rated coder, a{" "}
-      <span className="text-white">Specialist (1451 max)</span> on Codeforces, and a{" "}
-      <span className="text-white">Knight on LeetCode</span>. I&apos;ve solved over{" "}
-      <span className="text-white">700+ problems on LeetCode</span>, constantly improving my problem-solving skills.
-      <br />
-      <br />
-      I enjoy turning ideas into code and pushing my limits through projects and competitive programming challenges.
-    </div>
-  </div>
-</motion.section>
+        {/* About Section */}
+        <motion.section
+          id="about"
+          className="mt-12 sm:mt-20 md:mt-32 px-2 sm:px-4 scroll-mt-32"
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          viewport={{ once: true }}
+        >
+          <div className="max-w-3xl mx-auto">
+            <h2 className="text-white text-2xl sm:text-3xl md:text-4xl font-bold mb-6">
+              About Me
+            </h2>
 
+            <div className="text-gray-400 text-base sm:text-lg md:text-xl leading-relaxed text-justify">
+              I&apos;m a Computer Science undergraduate at{" "}
+              <span className="text-white font-medium">
+                IIITDM Jabalpur
+              </span>
+              , graduating in 2027, currently with a{" "}
+              <span className="text-white font-medium">8.3 CGPA</span>. I&apos;m
+              passionate about{" "}
+              <span className="text-white">
+                Data Structures, Algorithms
+              </span>{" "}
+              and building scalable applications using the{" "}
+              <span className="text-white">MERN Stack</span>.
+              <br />
+              <br />
+              I&apos;m a <span className="text-white">3⭐ CodeChef</span> rated
+              coder, a{" "}
+              <span className="text-white">
+                Specialist (1451 max) on Codeforces
+              </span>
+              , and a <span className="text-white">Knight on LeetCode</span>.
+              I&apos;ve solved over{" "}
+              <span className="text-white">
+                700+ problems on LeetCode
+              </span>
+              , constantly improving my problem-solving skills.
+              <br />
+              <br />I enjoy turning ideas into code and pushing my limits
+              through projects and competitive programming challenges.
+            </div>
+          </div>
+        </motion.section>
 
-        {/* Skills Section */}
+        {/* Skills */}
         <motion.section
           id="skills"
           className="mt-20 scroll-mt-32"
@@ -84,7 +113,119 @@ export default function Home() {
           <Skills />
         </motion.section>
 
-        {/* Projects Section */}
+        {/* Experience */}
+        <motion.section
+          id="experience"
+          className="mt-32 px-2 sm:px-4 scroll-mt-32"
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          viewport={{ once: true }}
+        >
+          <h2 className="text-white text-2xl sm:text-3xl md:text-4xl font-bold mb-8">
+            Experience
+          </h2>
+
+          <div className="bg-[#111827]/80 backdrop-blur-md rounded-2xl border border-gray-700 shadow-2xl p-8 hover:border-blue-500/40 transition-all">
+            <div className="flex flex-col md:flex-row md:justify-between md:items-start gap-4">
+              <div>
+                <h3 className="text-2xl font-semibold text-white">
+                  Software Engineering Intern
+                </h3>
+
+                <p className="text-blue-400 text-lg font-medium mt-1">
+                  Accenture
+                </p>
+
+                <p className="text-gray-400 mt-2">
+                  Worked on an AI-powered e-commerce chatbot focused on
+                  enhancing customer support and shopping experience through
+                  intelligent automation.
+                </p>
+              </div>
+
+              <a
+                href="https://drive.google.com/your-certificate-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 text-blue-400 hover:text-blue-300 transition-colors whitespace-nowrap"
+              >
+                Certificate
+                <ExternalLink size={18} />
+              </a>
+            </div>
+
+            <div className="mt-8">
+              <ul className="space-y-4 text-gray-300 leading-relaxed list-disc list-inside">
+                <li>
+                  Developed an{" "}
+                  <span className="text-white font-medium">
+                    FAQ rewriting pipeline
+                  </span>{" "}
+                  powered by{" "}
+                  <span className="text-white font-medium">Gemma</span> to
+                  generate clear, concise, and context-aware responses for
+                  customer queries.
+                </li>
+
+                <li>
+                  Built a{" "}
+                  <span className="text-white font-medium">
+                    user intent extraction
+                  </span>{" "}
+                  module using{" "}
+                  <span className="text-white font-medium">
+                    MiniLM embeddings
+                  </span>{" "}
+                  to understand customer requests and improve conversational
+                  routing.
+                </li>
+
+                <li>
+                  Integrated the chatbot with{" "}
+                  <span className="text-white font-medium">
+                    e-commerce Cart APIs
+                  </span>
+                  , enabling users to add, update, remove, and view products
+                  directly through natural language conversations.
+                </li>
+
+                <li>
+                  Worked on prompt engineering, backend API integration, and AI
+                  workflow optimization to improve chatbot accuracy and reduce
+                  response latency.
+                </li>
+
+                <li>
+                  Collaborated with engineers and mentors to build scalable,
+                  production-ready conversational AI features.
+                </li>
+              </ul>
+
+              <div className="flex flex-wrap gap-3 mt-8">
+                {[
+                  "Python",
+                  "Gemma",
+                  "MiniLM",
+                  "LLMs",
+                  "Prompt Engineering",
+                  "REST APIs",
+                  "AI Chatbots",
+                  "E-commerce",
+                ].map((skill) => (
+                  <span
+                    key={skill}
+                    className="px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-300 text-sm"
+                  >
+                    {skill}
+                  </span>
+                ))}
+              </div>
+            </div>
+          </div>
+        </motion.section>
+
+        {/* Projects */}
         <motion.section
           className="mt-40 px-2 sm:px-4 scroll-mt-32"
           id="projects"
@@ -96,6 +237,7 @@ export default function Home() {
           <h2 className="text-white text-2xl sm:text-3xl md:text-4xl font-bold mb-6">
             Projects
           </h2>
+
           <div className="flex flex-col gap-6">
             <ProjectCard
               title="Hospital Appointment Booking"
@@ -123,7 +265,7 @@ export default function Home() {
           </div>
         </motion.section>
 
-        {/* Contact Section */}
+        {/* Contact */}
         <motion.section
           id="contact"
           className="mt-35 mb-30 px-4 py-12 bg-[#111827]/80 backdrop-blur-md rounded-2xl shadow-2xl border border-gray-700 max-w-3xl mx-auto scroll-mt-32"
@@ -137,7 +279,6 @@ export default function Home() {
           </h2>
 
           <div className="space-y-6 text-gray-300 text-base sm:text-lg">
-            {/* Email */}
             <ContactItem
               icon={<Mail className="text-blue-400" size={22} />}
               href="mailto:nayannomm@gmail.com"
@@ -145,7 +286,6 @@ export default function Home() {
               color="blue"
             />
 
-            {/* GitHub */}
             <ContactItem
               icon={<Github className="text-blue-400" size={22} />}
               href="https://github.com/NAYAN-ACHARYA"
@@ -153,7 +293,6 @@ export default function Home() {
               color="blue"
             />
 
-            {/* LinkedIn */}
             <ContactItem
               icon={<Linkedin className="text-blue-400" size={22} />}
               href="https://www.linkedin.com/in/nayan-acharya-173a32226/"
@@ -161,7 +300,6 @@ export default function Home() {
               color="blue"
             />
 
-            {/* Instagram */}
             <ContactItem
               icon={<Instagram className="text-pink-400" size={22} />}
               href="https://www.instagram.com/nayan_2626?utm_source=qr&igsh=YjJ5amR5bjNvbTFq"
@@ -178,9 +316,14 @@ export default function Home() {
 function ContactItem({ icon, href, label, color }: ContactItemProps) {
   return (
     <div className="flex items-center gap-4 p-4 rounded-xl hover:bg-[#1f2937] transition-all group">
-      <div className={`bg-${color}-500/20 p-2 rounded-full group-hover:bg-${color}-500/30`}>
-        <div className="group-hover:scale-110 transition-transform">{icon}</div>
+      <div
+        className={`bg-${color}-500/20 p-2 rounded-full group-hover:bg-${color}-500/30`}
+      >
+        <div className="group-hover:scale-110 transition-transform">
+          {icon}
+        </div>
       </div>
+
       <a
         href={href}
         target="_blank"
